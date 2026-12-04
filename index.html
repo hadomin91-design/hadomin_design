@@ -639,7 +639,28 @@
       .stage{height:260px}
     }
     body.dialog-open{overflow:hidden}
-  </style>
+  
+
+    /* MOBILE FIRST-FOUR WORK CARDS — COMPACT IMAGE REEL */
+    @media (max-width:600px){
+      .hero-work-reel{width:100%;margin-top:18px;padding:0}
+      .reel-heading{margin-bottom:9px;padding-inline:0;font-size:.58rem}
+      .reel-heading span{font-size:.52rem;line-height:1.4}
+      .reel-track{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible;padding:0}
+      .hero-summary-card{width:100%;min-width:0;min-height:0;height:82px;display:grid;grid-template-columns:54px minmax(0,1fr);grid-template-rows:auto 1fr;gap:2px 9px;padding:6px;border-radius:13px;align-items:stretch}
+      .hero-summary-card img{grid-row:1/3;width:54px;height:70px;min-width:54px;min-height:70px;aspect-ratio:auto;object-fit:cover;object-position:center;border-radius:8px;opacity:.9}
+      .hero-summary-card span{align-self:end;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.67rem;line-height:1.2}
+      .hero-summary-card small{align-self:start;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.5rem;line-height:1.3}
+      .hero-summary-card:hover,.hero-summary-card.is-active{transform:translateY(-2px);}
+      .hero-summary-card:hover img,.hero-summary-card.is-active img{transform:none}
+    }
+    @media (max-width:380px){
+      .hero-summary-card{height:76px;grid-template-columns:48px minmax(0,1fr);gap:2px 7px;padding:5px}
+      .hero-summary-card img{width:48px;height:64px;min-width:48px;min-height:64px;border-radius:7px}
+      .hero-summary-card span{font-size:.6rem}
+      .hero-summary-card small{font-size:.46rem}
+    }
+</style>
 </head>
 <body>
   <div class="intro" id="intro" aria-label="Hadomin Design portfolio intro">
